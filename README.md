@@ -109,10 +109,6 @@ This will:
 4. Save visualization to `test_result.jpg`
 5. Print performance statistics
 
-## 📈 Next Steps
-
-- **Phase 2**: Add Zero-DCE++ low-light enhancement
-- **Phase 3**: Add monocular distance estimation and LED alerts
 
 ## 🤝 Troubleshooting
 
@@ -141,4 +137,3 @@ python main_phase1.py --camera 2
 
 ----------------------
 
-**Phase 1 Complete!** Ready for Phase 2 enhancement integration.🚀
